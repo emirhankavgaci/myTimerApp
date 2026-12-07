@@ -14,7 +14,7 @@ MyTimer is designed as a distraction-free, fixed-window (`FixedSingle`) desktop 
   
 
   $$
-  \text{Progress (\%)} = \frac{\text{Total Phase Seconds} - \text{Seconds Left}}{\text{Total Phase Seconds}}) \times 100
+  \text{Progress = (\%)} \frac{\text{Total Phase Seconds} - \text{Seconds Left}}{\text{Total Phase Seconds}}) \times 100
   $$
 
 * **Multi-State Control Button (`btnStartStop`) & Color-Coded Status Banner (`lblStatus`):**
